@@ -1,0 +1,42 @@
+# TradingAgents with GLM Integration Requirements
+
+# Core TradingAgents dependencies
+langchain>=0.1.0
+langchain-openai>=0.0.2
+langchain-experimental>=0.0.40
+langgraph>=0.0.20
+numpy>=1.24.0
+pandas>=2.0.0
+praw>=7.7.0
+stockstats>=0.5.4
+yfinance>=0.2.31
+typer>=0.9.0
+rich>=13.0.0
+questionary>=2.0.1
+
+# Additional data providers
+finnhub-python
+eodhd
+akshare
+tushare
+parsel
+requests
+tqdm
+pytz
+redis
+chromadb
+backtrader
+feedparser
+
+# Streamlit dependencies
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+
+# Additional LLM providers
+langchain_anthropic
+langchain-google-genai
+google-generativeai
+
+# Other utilities
+typing-extensions
+setuptools
